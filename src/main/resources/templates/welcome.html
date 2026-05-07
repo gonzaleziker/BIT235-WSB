@@ -1,0 +1,28 @@
+﻿<!--
+  * Name: iker
+  * Student ID: s1574165
+  * File: welcome.html
+-->
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body class="auth-page status-page success-page">
+<main class="page-shell">
+    <section class="auth-card status-card success-card">
+        <div class="status-icon" aria-hidden="true">âœ“</div>
+        <p class="eyebrow">Access granted</p>
+        <h1>Welcome back</h1>
+        <p class="status-copy" th:text="'Hello ' + ${username} + ', your login was successful.'">Hello user, your login was successful.</p>
+        <div class="card-actions">
+            <a class="secondary-btn" th:href="@{/login}">Sign out</a>
+        </div>
+    </section>
+</main>
+</body>
+</html>
+

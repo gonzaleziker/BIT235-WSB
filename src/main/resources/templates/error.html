@@ -1,0 +1,29 @@
+﻿<!--
+  * Name: iker
+  * Student ID: s1574165
+  * File: error.html
+-->
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Error</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body class="auth-page status-page error-page">
+<main class="page-shell">
+    <section class="auth-card status-card error-card">
+        <div class="status-icon" aria-hidden="true">!</div>
+        <p class="eyebrow">Login failed</p>
+        <h1>Check your details</h1>
+        <p class="status-copy" th:text="${errorMessage}">Invalid username or password. Please try again.</p>
+        <div class="card-actions">
+            <a class="primary-btn" th:href="@{/login}">Try again</a>
+        </div>
+    </section>
+</main>
+</body>
+</html>
+
+

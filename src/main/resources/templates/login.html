@@ -1,0 +1,43 @@
+﻿<!--
+  * Name: iker
+  * Student ID: s1574165
+  * File: login.html
+-->
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wiki Administrator Login</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body class="auth-page">
+<main class="page-shell">
+    <section class="auth-card">
+        <div class="brand-mark" aria-hidden="true">Wiki Spring Boot</div>
+        <div class="card-header">
+            <p class="eyebrow">Wiki admin access</p>
+            <h1>Sign in to continue</h1>
+            <p class="subtext">Use your administrator credentials to access the wiki dashboard.</p>
+        </div>
+
+        <form class="auth-form" th:action="@{/login}" method="post">
+            <div class="field-group">
+                <label for="username">Username</label>
+                <input id="username" name="username" type="text" placeholder="Enter username" autocomplete="username" required>
+            </div>
+
+            <div class="field-group">
+                <label for="password">Password</label>
+                <input id="password" name="password" type="password" placeholder="Enter password" autocomplete="current-password" required>
+            </div>
+
+            <button type="submit" class="primary-btn">Log in</button>
+        </form>
+
+        <p class="card-footer">Secure admin area Â· Spring Boot MVC</p>
+    </section>
+</main>
+</body>
+</html>
+
